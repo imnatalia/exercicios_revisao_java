@@ -1,0 +1,7 @@
+A primeira melhoria seria no uso de um Array no sistema de cadastro. Não é o ideal para um sistema de cadastro, pois poderá ocasionar em sérios problemas na aplicação quando o número de cadastros ultrapassar o limite do array, além da sua manipulação. A sugestão seria utilizar uma lista (ArrayList) no lugar, para garantir a escabilidade.
+
+Criar uma interface para o cálculo de impostos, para garantir que a alteração desacoplada desses impostos, podendo adicionar novas regras ou alterar as já existentes sem ter que alterar diretamente nas classes.
+
+Exclusão da classe Data, substituindo-a pela LocalDate. O Java oferece um pacote para isso que nos da maiores opções de manipulação.
+
+Seria melhor separar a parte de "imprimir" o menu com as classes que a usam. Criar uma view, onde teria a parte de exibição dos menus, é mais adequado e deixaria a classe CadastroPessoas, por exemplo, apenas com as lógicas de negócio.
